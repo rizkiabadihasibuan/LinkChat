@@ -1,58 +1,44 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 📱 LinkChat - Platform Komunikasi Digital Terintegrasi
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+[![Laravel Version](https://img.shields.io/badge/Laravel-v10+-red.svg)](https://laravel.com)
+[![PHP Version](https://img.shields.io/badge/PHP-v8.1+-blue.svg)](https://php.net)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-## About Laravel
+**LinkChat** adalah aplikasi berbasis web modern yang dirancang untuk memfasilitasi komunikasi, pertukaran informasi, dan interaksi sosial secara *real-time*. Projek ini dikembangkan menggunakan framework **Laravel** dengan fokus pada keamanan data, kecepatan pengiriman pesan, serta antarmuka pengguna yang responsif.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+Projek ini dibangun tidak hanya sebagai pemenuhan tugas akademik mata kuliah Pemrograman website 2, tetapi juga dirancang dengan semangat inovasi teknologi tepat guna yang sejalan dengan implementasi Tri Dharma Perguruan Tinggi demi mendukung digitalisasi lingkungan masyarakat maupun kampus.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+---
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## ✨ Fitur Unggulan
 
-## Learning Laravel
+*   **🔒 Sistem Autentikasi Aman:** Registrasi dan masuk akun menggunakan enkripsi kata sandi yang kuat serta validasi format data (Email/Nomor HP).
+*   **💬 Komunikasi Real-Time:** Pengiriman dan penerimaan pesan secara langsung tanpa perlu memuat ulang (*refresh*) halaman web.
+*   **🎨 Antarmuka Responsif & Modern:** Desain UI/UX yang bersih, estetik, dan nyaman digunakan baik melalui perangkat komputer (Desktop) maupun ponsel pintar (Mobile).
+*   **📂 Manajemen Profil Pengguna:** Fitur untuk memperbarui informasi akun, foto profil, dan status personal pengguna.
+*   **🚀 Optimasi Performa:** Manajemen *cache* dan struktur basis data yang dioptimalkan untuk menangani lalu lintas data chat yang cepat.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+---
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## 🛠️ Spesifikasi Teknologi (Tech Stack)
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+Aplikasi ini memanfaatkan ekosistem teknologi modern berikut:
 
-## Agentic Development
+| Komponen | Teknologi | Keterangan |
+| :--- | :--- | :--- |
+| **Backend Framework** | Laravel (PHP) | Struktur MVC, Routing, dan Arsitektur Server. |
+| **Database** | MySQL / MariaDB | Penyimpanan data pengguna dan riwayat chat. |
+| **Frontend Styling** | Tailwind CSS / Bootstrap | Desain antarmuka yang modern dan responsif. |
+| **Environment Tools** | Ngrok & Git | Alat bantu *tunneling* pengujian dan *version control*. |
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+---
 
+## 💻 Panduan Instalasi dan Menjalankan Projek
+
+Ikuti langkah-langkah berikut untuk menjalankan projek ini di lingkungan lokal (*localhost*) Anda:
+
+### 1. Kloning Repositori
+Unduh kodingan projek ini dari GitHub ke komputer Anda:
 ```bash
-composer require laravel/boost --dev
-
-php artisan boost:install
-```
-
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
-
-## Contributing
-
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+git clone [https://github.com/rizkiabadihasibuan/LinkChat.git](https://github.com/rizkiabadihasibuan/LinkChat.git)
+cd LinkChat
