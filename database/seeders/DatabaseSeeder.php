@@ -3,23 +3,26 @@
 namespace Database\Seeders;
 
 use App\Models\User;
-use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\Hash;
 
 class DatabaseSeeder extends Seeder
 {
-    use WithoutModelEvents;
-
-    /**
-     * Seed the application's database.
-     */
     public function run(): void
     {
-        // User::factory(10)->create();
+        $users = [
+            ['name' => 'Rizki', 'phone' => '081234567890', 'email' => 'rizki@linkchat.local'],
+            ['name' => 'Sultan', 'phone' => '081234567891', 'email' => 'sultan@linkchat.local'],
+            ['name' => 'Aulia', 'phone' => '081234567892', 'email' => 'aulia@linkchat.local'],
+            ['name' => 'Dimas', 'phone' => '081234567893', 'email' => 'dimas@linkchat.local'],
+            ['name' => 'Putri', 'phone' => '081234567894', 'email' => 'putri@linkchat.local'],
+        ];
 
-        User::factory()->create([
-            'name' => 'Test User',
-            'email' => 'test@example.com',
-        ]);
+        foreach ($users as $u) {
+            User::updateOrCreate(
+                ['phone' => $u['phone']],
+                array_merge($u, ['password' => Hash::make('123456')])
+            );
+        }
     }
 }

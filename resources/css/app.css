@@ -1,3 +1,21 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+    * { -webkit-tap-highlight-color: transparent; }
+    body { font-family: 'Inter', -apple-system, sans-serif; }
+}
+
+@layer components {
+    .wa-scroll::-webkit-scrollbar { width: 6px; }
+    .wa-scroll::-webkit-scrollbar-track { background: transparent; }
+    .wa-scroll::-webkit-scrollbar-thumb { background: #374045; border-radius: 3px; }
+    .wa-scroll::-webkit-scrollbar-thumb:hover { background: #4a5568; }
+
+    .msg-in { animation: slideUp 0.12s ease-out; }
+    @keyframes slideUp { from{opacity:0;transform:translateY(4px)} to{opacity:1;transform:translateY(0)} }
+
+    .bubble-sent { border-radius: 10px 10px 3px 10px; }
+    .bubble-received { border-radius: 10px 10px 10px 3px; }
+}

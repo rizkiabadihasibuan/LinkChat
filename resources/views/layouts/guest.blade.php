@@ -1,30 +1,32 @@
 <!DOCTYPE html>
-<html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <meta name="csrf-token" content="{{ csrf_token() }}">
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="csrf-token" content="{{ csrf_token() }}">
+<title>LinkChat</title>
+@vite(['resources/css/app.css','resources/js/app.js'])
+<style>body{font-family:'Segoe UI',system-ui,sans-serif;margin:0;background:#0a0f1a;color:#edf2f7}</style>
+</head>
+<body class="min-h-screen flex flex-col items-center justify-center px-4 py-8">
 
-        <title>{{ config('app.name', 'Laravel') }}</title>
+<!-- Background glow -->
+<div class="fixed top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-[#0ea5e9]/5 rounded-full blur-[120px] pointer-events-none"></div>
 
-        <!-- Fonts -->
-        <link rel="preconnect" href="https://fonts.bunny.net">
-        <link href="https://fonts.bunny.net/css?family=figtree:400,500,600&display=swap" rel="stylesheet" />
+<!-- Logo -->
+<div class="relative flex flex-col items-center mb-8">
+  <div class="w-16 h-16 bg-gradient-to-br from-[#0ea5e9] to-[#6366f1] rounded-2xl flex items-center justify-center shadow-xl shadow-[#0ea5e9]/25 mb-3">
+    <svg class="w-9 h-9 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H6l-2 2V4h16v12z"/></svg>
+  </div>
+  <h1 class="text-[26px] font-bold bg-gradient-to-r from-[#0ea5e9] to-[#818cf8] bg-clip-text text-transparent">LinkChat</h1>
+  <p class="text-[#64748b] text-[13px] mt-1">Real-time messaging</p>
+</div>
 
-        <!-- Scripts -->
-        @vite(['resources/css/app.css', 'resources/js/app.js'])
-    </head>
-    <body class="font-sans text-gray-900 antialiased">
-        <div class="min-h-screen flex flex-col sm:justify-center items-center pt-6 sm:pt-0 bg-gray-100">
-            <div>
-                <a href="/">
-                    <x-application-logo class="w-20 h-20 fill-current text-gray-500" />
-                </a>
-            </div>
+<!-- Card -->
+<div class="relative w-full max-w-[400px] bg-[#0f172a] rounded-2xl p-7 shadow-2xl border border-[#1e293b]">
+  {{ $slot }}
+</div>
 
-            <div class="w-full sm:max-w-md mt-6 px-6 py-4 bg-white shadow-md overflow-hidden sm:rounded-lg">
-                {{ $slot }}
-            </div>
-        </div>
-    </body>
+<p class="mt-8 text-[11px] text-[#475569]">&copy; {{ date('Y') }} LinkChat &middot; Secure Messaging</p>
+</body>
 </html>
